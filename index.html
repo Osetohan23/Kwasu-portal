@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KWASU Integrated Portal</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="background"></div>
+
+    <div class="login-box">
+      <div class="logo-area">
+        <img src="logoo.png" alt="KWASU Logo" />
+        <hr class="logo-line" />
+        <h2 class="portal-title">
+          <span class="kwasu-text">KWASU</span><br />
+          <span class="portal-text">Integrated Portal</span>
+        </h2>
+      </div>
+
+      <p class="signin-text">Please sign in to your account below.</p>
+
+      <form id="loginForm">
+        <input
+          type="text"
+          id="matric"
+          placeholder="Application No/ Reg. No/ Matric No."
+          required
+        />
+
+        <input
+          type="password"
+          id="password"
+          placeholder="Password here..."
+          required
+        />
+
+        <div class="links">
+          <p>
+            New Programme Application?
+            <a href="#"><i>Click here to apply</i></a>
+          </p>
+          <p>
+            Transcript Application?
+            <a href="#"><i>Click here to apply</i></a>
+          </p>
+        </div>
+
+        <div class="buttons">
+          <button type="button" class="recover-btn">Recover Password</button>
+          <button type="submit" class="login-btn">Login</button>
+        </div>
+      </form>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
